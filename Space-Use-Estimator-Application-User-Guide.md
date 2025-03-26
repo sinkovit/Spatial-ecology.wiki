@@ -1,19 +1,19 @@
 #### This following describes how to use the application to estimate animals&#39; space use. This guide covers all steps to complete analyses, from loading data through downloading results. &nbsp;If you are using the container version of this application, please see our <a href="https://github.com/sinkovit/Spatial-ecology">GitHub README</a>&nbsp;for info on setting up your own Stadia Maps key.
 
-## <a id="toc" name="toc"></a>Table Of Content (TOC)
+#### <a id="toc" name="toc"></a>Table Of Content (TOC)
 
-<ul>
-	<li><a href="#starting_app"><strong>Starting app</strong></a></li>
-	<li><strong><a href="#loading_data">Loading data</a></strong></li>
-	<li><a href="#viewing_data"><strong>Viewing data</strong></a></li>
-	<li><a href="#quitting_app"><strong>Quitting app</strong></a></li>
-	<li><a href="#appendix"><strong>Appendices</strong></a>
-	<ul>
-		<li><strong><a href="#data_format">Data format</a></strong></li>
-		<li><a href="#projects"><b>Projects</b></a></li>
-	</ul>
-	</li>
-</ul>
+* <ul>
+* 	<li><a href="#starting_app"><strong>Starting app</strong></a></li>
+* 	<li><strong><a href="#loading_data">Loading data</a></strong></li>
+* 	<li><a href="#viewing_data"><strong>Viewing data</strong></a></li>
+* 	<li><a href="#quitting_app"><strong>Quitting app</strong></a></li>
+* 	<li><a href="#appendix"><strong>Appendices</strong></a>
+* 	<ul>
+* 		<li><strong><a href="#data_format">Data format</a></strong></li>
+* 		<li><a href="#projects"><b>Projects</b></a></li>
+* 	</ul>
+* 	</li>
+* </ul>
 
 <h3><a id="starting_app" name="starting_app"></a>STARTING APP (<a href="#toc">TOC</a>)
 <p>You can run the space use estimator application using [RStudio](https://posit.co/download/rstudio-desktop/) on your own laptop.</p>
