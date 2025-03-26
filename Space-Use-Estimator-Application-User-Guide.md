@@ -3,10 +3,10 @@
 #### <a id="toc" name="toc"></a>Table Of Content (TOC)
 
 * <a href="#starting_app">Starting app</a></li>
-* <strong><a href="#loading_data">Loading data</a>
-* <a href="#viewing_data"><strong>Viewing data</a>
-* <a href="#quitting_app"><strong>Quitting app</a>
-* <a href="#appendix"><strong>Appendices</a>
+* <a href="#loading_data">Loading data</a>
+* <a href="#viewing_data">Viewing data</a>
+* <a href="#quitting_app">Quitting app</a>
+* <a href="#appendix">Appendices</a>
    * <a href="#data_format">Data format</a>
    * <a href="#projects"><b>Projects</b></a>
 
