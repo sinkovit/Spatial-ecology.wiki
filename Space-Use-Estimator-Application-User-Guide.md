@@ -37,12 +37,12 @@ You can run the space use estimator application using [RStudio](https://posit.co
 
 <table>
   <tr>
-    <td width="30%" valign="top">
+    <td width="50%" valign="top">
       Files that are loaded from your computer or Movebank can be saved to your SEG workspace for future use. This can be helpful when working with data that will be processed over the course of multiple sessions since the user will not need to retransfer data to the SEG. Storing data on the SEG can also help you to organize your work by keeping files in a subdirectory you've specified.
 <br><br>
 Once your data has been successfully loaded, you can save your data files within your home folder hierarchy or to your projects (see appendix "Projects" for more info). When you click on the <b>Save</b> button, a file browser will appear and you can choose either your <b>Home</b> or <b>Volume</b> (project) folders from the drop-down menu near the top and optionally change the filename on the lower right and then lastly click on the <b>Save</b> button on lower right.
     </td>
-    <td width="70%">
+    <td width="50%">
       <img src="https://github.com/user-attachments/assets/a2c1d8fa-0663-4a31-acac-f09c5890fe6b" alt="Description of image">
     </td>
   </tr>
