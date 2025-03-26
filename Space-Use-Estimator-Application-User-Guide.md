@@ -1,4 +1,4 @@
-### This following describes how to use the application to estimate animals&#39; space use. This guide covers all steps to complete analyses, from loading data through downloading results. &nbsp;If you are using the container version of this application, please see our <a href="https://github.com/sinkovit/Spatial-ecology">GitHub README</a>&nbsp;for info on setting up your own Stadia Maps key.
+#### This following describes how to use the application to estimate animals&#39; space use. This guide covers all steps to complete analyses, from loading data through downloading results. &nbsp;If you are using the container version of this application, please see our <a href="https://github.com/sinkovit/Spatial-ecology">GitHub README</a>&nbsp;for info on setting up your own Stadia Maps key.
 
 ## <a id="toc" name="toc"></a>Table Of Content (TOC)
 
