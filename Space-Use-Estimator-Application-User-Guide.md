@@ -68,7 +68,7 @@ Once the data has been loaded, a&nbsp;&quot;<strong>Summary</strong>&quot; (one 
 <p>The complete data can be seen by selecting the &ldquo;<strong>All</strong>&rdquo; tab. This option is provided to confirm that data has been loaded and processed correctly. The column names will not necessarily correspond to those in the input file and instead reflect calculated and renamed quantities for internal use by the SEG.</p>
     </td>
     <td width="50%">
-image here
+![Screenshot_2025-01-15_at_2 13 36_PM](https://github.com/user-attachments/assets/8ba0cc88-7af9-4158-a61a-31f314fe6910)
     </td>
   </tr>
 </table>
