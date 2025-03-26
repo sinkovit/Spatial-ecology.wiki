@@ -15,11 +15,8 @@
 	</li>
 </ul>
 
-<p>&nbsp;</p>
-
-<h3><a id="starting_app" name="starting_app"></a>STARTING APP (<a href="#toc">TOC</a>)<img alt="" src="https://uccommunityhub.hubzero.org/groups/spaceuseecology/File:Screenshot_2025-02-04_at_2.34.36_PM.png" style="width: 300px; height: 125px; float: right; margin-left: 1rem;" /></h3>
-
-<p>You can start the space use estimator application from the main menu near the upper right by clicking on the &quot;<strong>Space Use Estimator</strong>&quot; drop-down menu and select &ldquo;<strong>Launch application</strong>&rdquo;:</p>
+<h3><a id="starting_app" name="starting_app"></a>STARTING APP (<a href="#toc">TOC</a>)
+<p>You can run the space use estimator application using [RStudio](https://posit.co/download/rstudio-desktop/) on your own laptop.</p>
 
 <h3><a id="loading_data" name="loading_data"></a>LOADING DATA (<a href="#toc">TOC</a>)</h3>
 
