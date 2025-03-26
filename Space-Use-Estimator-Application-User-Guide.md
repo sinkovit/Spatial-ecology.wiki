@@ -2,18 +2,13 @@
 
 #### <a id="toc" name="toc"></a>Table Of Content (TOC)
 
-* <ul>
-* 	<li><a href="#starting_app"><strong>Starting app</strong></a></li>
-* 	<li><strong><a href="#loading_data">Loading data</a></strong></li>
-* 	<li><a href="#viewing_data"><strong>Viewing data</strong></a></li>
-* 	<li><a href="#quitting_app"><strong>Quitting app</strong></a></li>
-* 	<li><a href="#appendix"><strong>Appendices</strong></a>
-* 	<ul>
-* 		<li><strong><a href="#data_format">Data format</a></strong></li>
-* 		<li><a href="#projects"><b>Projects</b></a></li>
-* 	</ul>
-* 	</li>
-* </ul>
+* <a href="#starting_app"><strong>Starting app</strong></a></li>
+* <strong><a href="#loading_data">Loading data</a></strong></li>
+* <a href="#viewing_data"><strong>Viewing data</strong></a></li>
+* <a href="#quitting_app"><strong>Quitting app</strong></a></li>
+* <a href="#appendix"><strong>Appendices</strong></a>
+   * <strong><a href="#data_format">Data format</a></strong></li>
+   * <a href="#projects"><b>Projects</b></a></li>
 
 <h3><a id="starting_app" name="starting_app"></a>STARTING APP (<a href="#toc">TOC</a>)
 <p>You can run the space use estimator application using [RStudio](https://posit.co/download/rstudio-desktop/) on your own laptop.</p>
