@@ -11,7 +11,7 @@
    * <a href="#projects">Projects</a>
 
 #### <h3><a id="starting_app" name="starting_app"></a>STARTING APP (<a href="#toc">TOC</a>)
-<p>You can run the space use estimator application using [RStudio](https://posit.co/download/rstudio-desktop/) on your own laptop.</p>
+<p>You can run the space use estimator application using [RStudio](https://posit.co/download/rstudio-desktop/)).</p>
 
 <h3><a id="loading_data" name="loading_data"></a>LOADING DATA (<a href="#toc">TOC</a>)</h3>
 
