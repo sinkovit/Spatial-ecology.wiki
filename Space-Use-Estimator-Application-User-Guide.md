@@ -35,7 +35,7 @@ You can run the space use estimator application using [RStudio](https://posit.co
 	<li>Data formatting issue - on rare occasions, there are errors loading some studies. &nbsp;If you would like us to help you debug the problem, <a href="https://uccommunityhub.hubzero.org/support/ticket/new">submit a support ticket</a> and <strong>be sure to include the study ID</strong> of the data you are trying to retrieve.</li>
 </ul>
 
-<table>
+<table style="border: none !important;">
   <tr>
     <td width="50%" valign="top">
       Files that are loaded from your computer or Movebank can be saved to your SEG workspace for future use. This can be helpful when working with data that will be processed over the course of multiple sessions since the user will not need to retransfer data to the SEG. Storing data on the SEG can also help you to organize your work by keeping files in a subdirectory you've specified.
@@ -48,11 +48,12 @@ Once your data has been successfully loaded, you can save your data files within
   </tr>
 </table>
 
-<p style="clear:right;">&nbsp;</p>
-
 <h3><a id="viewing_data" name="viewing_data"></a>VIEWING DATA (<a href="#toc">TOC</a>)</h3>
 
-<img alt="" src="https://uccommunityhub.hubzero.org/groups/spaceuseecology/File:Screenshot_2025-01-15_at_2.13.36_PM.png" style="width: 500px; height: 256px; float: right; margin-left:1rem;" />Once the data has been loaded, a&nbsp;&quot;<strong>Summary</strong>&quot; (one record per animal) tab will be displayed at the bottom of the app. &nbsp; This summary information is included so that the user can get a quick overview of the data, compare the relative spatial extents of the animals and estimate the sizes of the files that will be generated using the BBMM. &nbsp;This information&nbsp;includes:</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+Once the data has been loaded, a&nbsp;&quot;<strong>Summary</strong>&quot; (one record per animal) tab will be displayed at the bottom of the app. &nbsp; This summary information is included so that the user can get a quick overview of the data, compare the relative spatial extents of the animals and estimate the sizes of the files that will be generated using the BBMM. &nbsp;This information&nbsp;includes:</p>
 
 <ul>
 	<li aria-level="1" dir="ltr">
@@ -65,6 +66,12 @@ Once your data has been successfully loaded, you can save your data files within
 </ul>
 
 <p>The complete data can be seen by selecting the &ldquo;<strong>All</strong>&rdquo; tab. This option is provided to confirm that data has been loaded and processed correctly. The column names will not necessarily correspond to those in the input file and instead reflect calculated and renamed quantities for internal use by the SEG.</p>
+    </td>
+    <td width="50%">
+image here
+    </td>
+  </tr>
+</table>
 
 <h4>Estimating Space Use</h4>
 
