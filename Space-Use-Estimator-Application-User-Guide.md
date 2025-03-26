@@ -11,7 +11,7 @@
    * <a href="#projects">Projects</a>
 
 #### <h3><a id="starting_app" name="starting_app"></a>STARTING APP (<a href="#toc">TOC</a>)
-<p>You can run the space use estimator application using [RStudio](https://posit.co/download/rstudio-desktop/)).</p>
+You can run the space use estimator application using [RStudio](https://posit.co/download/rstudio-desktop/).
 
 <h3><a id="loading_data" name="loading_data"></a>LOADING DATA (<a href="#toc">TOC</a>)</h3>
 
@@ -35,15 +35,24 @@
 	<li>Data formatting issue - on rare occasions, there are errors loading some studies. &nbsp;If you would like us to help you debug the problem, <a href="https://uccommunityhub.hubzero.org/support/ticket/new">submit a support ticket</a> and <strong>be sure to include the study ID</strong> of the data you are trying to retrieve.</li>
 </ul>
 
-<p>Files that are loaded from your computer or Movebank can be saved to your SEG workspace for future use. &nbsp;This can be helpful when working with data that will be processed over the course of multiple sessions since the user will not need to retransfer data to the SEG. Storing data on the SEG can also help you to organize your work by keeping files in a subdirectory you&#39;ve specified.</p>
-
-<p><img alt="" src="https://uccommunityhub.hubzero.org/groups/spaceuseecology/File:unnamed.png" style="width: 450px; height: 359px; float: right; margin-left:1rem;" />Once your data has been successfully loaded, you can save your data files within your home folder hierarchy or to your projects (see appendix &ldquo;Projects&rdquo; for more info).&nbsp; When you click on the &ldquo;<strong>Save</strong>&rdquo; button, a file browser will appear and you can choose either your <strong>Home</strong> or <strong>Volume</strong> (project) folders from the drop-down menu near the top and optionally change the filename on the lower right and then lastly click on the &quot;<strong>Save</strong>&quot; button on lower right:</p>
+<table>
+  <tr>
+    <td width="30%" valign="top">
+      Files that are loaded from your computer or Movebank can be saved to your SEG workspace for future use. This can be helpful when working with data that will be processed over the course of multiple sessions since the user will not need to retransfer data to the SEG. Storing data on the SEG can also help you to organize your work by keeping files in a subdirectory you've specified.
+<br><br>
+Once your data has been successfully loaded, you can save your data files within your home folder hierarchy or to your projects (see appendix "Projects" for more info). When you click on the <b>Save</b> button, a file browser will appear and you can choose either your <b>Home</b> or <b>Volume</b> (project) folders from the drop-down menu near the top and optionally change the filename on the lower right and then lastly click on the <b>Save</b> button on lower right.
+    </td>
+    <td width="70%">
+      <img src="https://github.com/user-attachments/assets/a2c1d8fa-0663-4a31-acac-f09c5890fe6b" alt="Description of image">
+    </td>
+  </tr>
+</table>
 
 <p style="clear:right;">&nbsp;</p>
 
 <h3><a id="viewing_data" name="viewing_data"></a>VIEWING DATA (<a href="#toc">TOC</a>)</h3>
 
-<p><img alt="" src="https://uccommunityhub.hubzero.org/groups/spaceuseecology/File:Screenshot_2025-01-15_at_2.13.36_PM.png" style="width: 500px; height: 256px; float: right; margin-left:1rem;" />Once the data has been loaded, a&nbsp;&quot;<strong>Summary</strong>&quot; (one record per animal) tab will be displayed at the bottom of the app. &nbsp; This summary information is included so that the user can get a quick overview of the data, compare the relative spatial extents of the animals and estimate the sizes of the files that will be generated using the BBMM. &nbsp;This information&nbsp;includes:</p>
+<img alt="" src="https://uccommunityhub.hubzero.org/groups/spaceuseecology/File:Screenshot_2025-01-15_at_2.13.36_PM.png" style="width: 500px; height: 256px; float: right; margin-left:1rem;" />Once the data has been loaded, a&nbsp;&quot;<strong>Summary</strong>&quot; (one record per animal) tab will be displayed at the bottom of the app. &nbsp; This summary information is included so that the user can get a quick overview of the data, compare the relative spatial extents of the animals and estimate the sizes of the files that will be generated using the BBMM. &nbsp;This information&nbsp;includes:</p>
 
 <ul>
 	<li aria-level="1" dir="ltr">
