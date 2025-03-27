@@ -52,8 +52,14 @@ Once your data has been successfully loaded, you can save your data files within
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="60%" valign="top">
 Once the data has been loaded, a&nbsp;&quot;<strong>Summary</strong>&quot; (one record per animal) tab will be displayed at the bottom of the app. &nbsp; This summary information is included so that the user can get a quick overview of the data, compare the relative spatial extents of the animals and estimate the sizes of the files that will be generated using the BBMM. &nbsp;This information&nbsp;includes:</p>
+    </td>
+    <td width="40%">
+<img src="https://github.com/user-attachments/assets/8ba0cc88-7af9-4158-a61a-31f314fe6910">
+    </td>
+  </tr>
+</table>
 
 <ul>
 	<li aria-level="1" dir="ltr">
@@ -66,12 +72,6 @@ Once the data has been loaded, a&nbsp;&quot;<strong>Summary</strong>&quot; (one 
 </ul>
 
 <p>The complete data can be seen by selecting the &ldquo;<strong>All</strong>&rdquo; tab. This option is provided to confirm that data has been loaded and processed correctly. The column names will not necessarily correspond to those in the input file and instead reflect calculated and renamed quantities for internal use by the SEG.</p>
-    </td>
-    <td width="50%">
-![Screenshot_2025-01-15_at_2 13 36_PM](https://github.com/user-attachments/assets/8ba0cc88-7af9-4158-a61a-31f314fe6910)
-    </td>
-  </tr>
-</table>
 
 <h4>Estimating Space Use</h4>
 
