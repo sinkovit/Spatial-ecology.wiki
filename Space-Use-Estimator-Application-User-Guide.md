@@ -1,8 +1,7 @@
 #### This following describes how to use the application to estimate animals&#39; space use. This guide covers all steps to complete analyses, from loading data through downloading results. &nbsp;If you are using the container version of this application, please see our <a href="https://github.com/sinkovit/Spatial-ecology">GitHub README</a>&nbsp;for info on setting up your own Stadia Maps key.
 
-#### <a id="toc" name="toc"></a>Table Of Content (TOC)
+#### <a id="toc" name="toc"></a>Table of Content (TOC)
 
-* <a href="#starting_app">Starting app</a></li>
 * <a href="#loading_data">Loading data</a>
 * <a href="#viewing_data">Viewing data</a>
 * <a href="#quitting_app">Quitting app</a>
@@ -10,22 +9,18 @@
    * <a href="#data_format">Data format</a>
    * <a href="#projects">Projects</a>
 
-#### <h3><a id="starting_app" name="starting_app"></a>STARTING APP (<a href="#toc">TOC</a>)
-You can run the space use estimator application using [RStudio](https://posit.co/download/rstudio-desktop/).
-
 <h3><a id="loading_data" name="loading_data"></a>LOADING DATA (<a href="#toc">TOC</a>)</h3>
 
-<p>After launching the application, the first step is to load your data. &nbsp;In the &quot;<strong>Data</strong>&quot; tab on the left side, you have 3 options on how to load your data:&nbsp;</p>
+<p>After launching the application, the first step is to load your data. &nbsp;In the &quot;<strong>Data</strong>&quot; tab on the left side, you have 2 options on how to load your data:&nbsp;</p>
 
 <ol>
 	<li>
 	<p><strong>Your computer (</strong>see <a href="#data_format">Data format appendix</a> for the support file format)</p>
 	</li>
 	<li><a href="http://movebank.org"><strong>Movebank</strong></a>: an online platform&nbsp;for archiving and sharing animal tracking data. &nbsp;To load data from Movebank, you need to have a Movebank account, know the study ID and have permission to access the study data. &nbsp;Permission are set by the data owner on the Movebank platform and can vary significantly across data sets so you may be required to first logging into Movebank directly to accept licensing terms, which can vary significantly across data sets.</li>
-	<li><strong>Gateway</strong>: files in your SEG workspace</li>
 </ol>
 
-<p>When loading data files from your computer or the gateway, the data file <strong>must</strong> contain&nbsp;the Coordinate system (Latitude/Longitude or Universal Transverse Mercator (UTM)) and Datum parameters. &nbsp;Furthermore, if UTM is selected, the user must enter a zone and select a datum. The zone may include a &ldquo;N&rdquo; or &ldquo;S&rdquo; designation, but it is not required. For example, &ldquo;11&rdquo; and &ldquo;11N&rdquo; would both be valid. Currently, a&nbsp;zone must be entered, even if the data file contains a zone column. &nbsp;Once the path to the data file, coordinate system, and datum have been selected, clicking the &ldquo;<strong>Load</strong>&rdquo; button will load the data into the app.</p>
+<p>When loading data files from your computer, the data file <strong>must</strong> contain&nbsp;the Coordinate system (Latitude/Longitude or Universal Transverse Mercator (UTM)) and Datum parameters. &nbsp;Furthermore, if UTM is selected, the user must enter a zone and select a datum. The zone may include a &ldquo;N&rdquo; or &ldquo;S&rdquo; designation, but it is not required. For example, &ldquo;11&rdquo; and &ldquo;11N&rdquo; would both be valid. Currently, a&nbsp;zone must be entered, even if the data file contains a zone column. &nbsp;Once the path to the data file, coordinate system, and datum have been selected, clicking the &ldquo;<strong>Load</strong>&rdquo; button will load the data into the app.</p>
 
 <p>Data loaded from Movebank always contains latitudes and longitudes so you do not need to select a coordinate system. &nbsp;Once you specify your Movebank username, password and study ID, clicking the &ldquo;<strong>Load</strong>&rdquo; button will load the data into the app. &nbsp;The app will save your info for future use. &nbsp;If you are having trouble loading the data from Movebank, it may be caused by one or more of the following conditions:</p>
 
@@ -38,9 +33,9 @@ You can run the space use estimator application using [RStudio](https://posit.co
 <table style="border: none !important;">
   <tr>
     <td width="50%" valign="top">
-      Files that are loaded from your computer or Movebank can be saved to your SEG workspace for future use. This can be helpful when working with data that will be processed over the course of multiple sessions since the user will not need to retransfer data to the SEG. Storing data on the SEG can also help you to organize your work by keeping files in a subdirectory you've specified.
+      Files that are loaded from Movebank can be saved to your computer for future use. This can be helpful when working with data that will be processed over the course of multiple sessions since the user will not need to reload the data. Storing data locally can also help you to organize your work by keeping files in a subdirectory you've specified.
 <br><br>
-Once your data has been successfully loaded, you can save your data files within your home folder hierarchy or to your projects (see appendix "Projects" for more info). When you click on the <b>Save</b> button, a file browser will appear and you can choose either your <b>Home</b> or <b>Volume</b> (project) folders from the drop-down menu near the top and optionally change the filename on the lower right and then lastly click on the <b>Save</b> button on lower right.
+Once your data has been successfully loaded, you can save your data files within your home folder hierarchy. When you click on the <b>Save</b> button, a file browser will appear and you can navigate to the directory/folder of your choosing and optionally change the filename on the lower right and then lastly click on the <b>Save</b> button on lower right.
     </td>
     <td width="50%">
       <img src="https://github.com/user-attachments/assets/a2c1d8fa-0663-4a31-acac-f09c5890fe6b" alt="Description of image">
