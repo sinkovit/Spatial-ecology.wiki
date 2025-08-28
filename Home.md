@@ -1,1 +1,3 @@
 Welcome to the Spatial-ecology wiki!
+
+Please read our GitHub [Readme](https://github.com/sinkovit/Spatial-ecology) to get started...
