@@ -7,7 +7,6 @@
 * <a href="#quitting_app">Quitting app</a>
 * <a href="#appendix">Appendices</a>
    * <a href="#data_format">Data format</a>
-   * <a href="#projects">Projects</a>
 
 <h3><a id="loading_data" name="loading_data"></a>LOADING DATA (<a href="#toc">TOC</a>)</h3>
 
@@ -26,7 +25,7 @@
 
 <ul>
 	<li>Movebank server - occasionally Movebank servers or data retrieval service&nbsp;will undergo maintenance or have problems and not be useable. &nbsp;Also, the Movebank server may throttle the data requests and deny a request; if this happens, you can wait a bit and try to load the data again.</li>
-	<li>Data permission issue - depending on the license set by the&nbsp;owner of the data, you may need to <a href="https://www.movebank.org/cms/movebank-login">login on the Movebank platform</a>, request permission to access the data and also accept the license <strong>before</strong> you can retrieve the data with the SEG app.</li>
+	<li>Data permission issue - depending on the license set by the&nbsp;owner of the data, you may need to <a href="https://www.movebank.org/cms/movebank-login">login on the Movebank platform</a>, request permission to access the data and also accept the license <strong>before</strong> you can retrieve the data with this application.</li>
 	<li>Data formatting issue - on rare occasions, there are errors loading some studies. &nbsp;If you would like us to help you debug the problem, <a href="https://uccommunityhub.hubzero.org/support/ticket/new">submit a support ticket</a> and <strong>be sure to include the study ID</strong> of the data you are trying to retrieve.</li>
 </ul>
 
@@ -48,7 +47,7 @@ Once your data has been successfully loaded, you can save your data files within
 <table>
   <tr>
     <td width="60%" valign="top">
-Once the data has been loaded, a&nbsp;&quot;<strong>Summary</strong>&quot; (one record per animal) tab will be displayed at the bottom of the app. &nbsp; This summary information is included so that the user can get a quick overview of the data, compare the relative spatial extents of the animals and estimate the sizes of the files that will be generated using the BBMM. &nbsp;This information&nbsp;includes:</p>
+Once the data has been loaded, a&nbsp;&quot;<strong>Summary</strong>&quot; (one record per animal) tab will be displayed at the bottom of the app. &nbsp; This summary information is included so that the user can get a quick overview of the data, compare the relative spatial extents of the animals and estimate the sizes of the files that will be generated using the BBMM.</p>
     </td>
     <td width="40%">
 <img src="https://github.com/user-attachments/assets/8ba0cc88-7af9-4158-a61a-31f314fe6910">
@@ -56,6 +55,7 @@ Once the data has been loaded, a&nbsp;&quot;<strong>Summary</strong>&quot; (one 
   </tr>
 </table>
 
+This information includes:
 <ul>
 	<li aria-level="1" dir="ltr">
 	<p dir="ltr" role="presentation">Easting and Northing minimum and maximum values, which identify the lower left and upper right most points from the dataset(latitude/longitude, if provided, are automatically converted to UTM coordinates).</p>
@@ -66,7 +66,7 @@ Once the data has been loaded, a&nbsp;&quot;<strong>Summary</strong>&quot; (one 
 	<li>Grid dimensions, which provides approximate extend of a rectangular grid that encompasses all the data for that animal used in the Brownian Bridge Markov Model (BBMM) at different cell sizes of 30m, 60m, 100m, and 300m, for example.</li>
 </ul>
 
-<p>The complete data can be seen by selecting the &ldquo;<strong>All</strong>&rdquo; tab. This option is provided to confirm that data has been loaded and processed correctly. The column names will not necessarily correspond to those in the input file and instead reflect calculated and renamed quantities for internal use by the SEG.</p>
+<p>The complete data can be seen by selecting the &ldquo;<strong>All</strong>&rdquo; tab. This option is provided to confirm that data has been loaded and processed correctly. The column names will not necessarily correspond to those in the input file and instead reflect calculated and renamed quantities for internal use by the application.</p>
 
 <h4>Estimating Space Use</h4>
 
@@ -85,7 +85,7 @@ Once the data has been loaded, a&nbsp;&quot;<strong>Summary</strong>&quot; (one 
 	<li>Clicking the &ldquo;<strong>Plot</strong>&rdquo; button.</li>
 </ol>
 
-<p>The area of the display is set to the smallest rectangle containing the data for the selected animals, plus a buffer that is applied at all four boundaries. &nbsp;The resolution of the map is set automatically based on the area of the display. This allows for sufficient level of detail for animals that travel over small distances, while avoiding the import of excessive amounts of map data for animals with large spatial extents. Note that the GIS capabilities of the SEG are limited and we make no attempt to fully replicate advanced GIS systems.</p>
+<p>The area of the display is set to the smallest rectangle containing the data for the selected animals, plus a buffer that is applied at all four boundaries. &nbsp;The resolution of the map is set automatically based on the area of the display. This allows for sufficient level of detail for animals that travel over small distances, while avoiding the import of excessive amounts of map data for animals with large spatial extents. Note that the GIS capabilities of the application are limited and we make no attempt to fully replicate advanced GIS systems.</p>
 
 <h5>Brownian Bridge Movement Model (BBMM)&nbsp;</h5>
 
@@ -117,25 +117,21 @@ Once the data has been loaded, a&nbsp;&quot;<strong>Summary</strong>&quot; (one 
 
 <h3><a id="quitting_app" name="quitting_app"></a>QUITTING&nbsp;APP (<a href="#toc">TOC</a>)&nbsp;</h3>
 
-<p dir="ltr"><img alt="" src="https://uccommunityhub.hubzero.org/groups/spaceuseecology/File:Screenshot_2025-02-04_at_1.52.40_PM.png" style="width: 52px; height: 54px; float: right;" />You should quit your application session when done so that the shared compute resource can be freed up for other users. &nbsp;You can also use this option to stop analyses from running. &nbsp;To quit, click&nbsp;on the power icon on the upper right corner.&nbsp; When your session ends, you will be taken to your account dashboard.&nbsp;&nbsp;</p>
+<p dir="ltr">To quit, clic on the power icon on the upper right corner.&nbsp.  You can also use this option to stop analyses from running</p>
 
 <hr />
 <h3><a id="appendix" name="appendix"></a>APPENDICES</h3>
 
 <h3><a id="data_format" name="data_format"></a>Data format&nbsp;(<a href="#toc">TOC</a>)</h3>
 
-<p>The variation in data formats presents one of the biggest challenges in the implementation of the SEG. This section describes how the SEG handles custom data formats. We suggest that you try loading your data first and refer to this section if you encounter errors since we put considerable effort into making the SEG as accommodating as possible.</p>
+<p>The variation in data formats presents one of the biggest challenges in the implementation of the application. This section describes how the application handles custom data formats. We suggest that you try loading your data first and refer to this section if you encounter errors since we put considerable effort into making the loading as accommodating as possible.</p>
 
 <p dir="ltr">The basic information that <strong>should</strong> be included in the input file are:</p>
 
 <ol>
-	<li aria-level="1" dir="ltr">
-	<p dir="ltr" role="presentation">id &ndash; this column provides a unique number for each individual animal in the dataset. &nbsp;</p>
-
-	<p>If an animal identifier column is not provided, the assumption is made that all data in the file is for a single animal. In this case, an identifier field will be automatically created and populated with a value of &lsquo;1&rsquo;. The SEG accepts both integer and string identifiers and a single file can mix the two. For example, the set of identifiers &ldquo;124, 125a, 125b, 126&rdquo; would be valid.</p>
-
+	<li>id &ndash; this column provides a unique number for each individual animal in the dataset.</p>
+	<p>If an animal identifier column is not provided, the assumption is made that all data in the file is for a single animal. In this case, an identifier field will be automatically created and populated with a value of &lsquo;1&rsquo;. The application accepts both integer and string identifiers and a single file can mix the two. For example, the set of identifiers &ldquo;124, 125a, 125b, 126&rdquo; would be valid.</p>
 	<p>The animal identifier column must have one of the following names:</p>
-
 	<ul>
 		<li>id, Id, ID, identifier, Identifier, IDENTIFIER</li>
 		<li>individual-local-identifier, individual_local_identifier, individual.local.identifier</li>
@@ -144,13 +140,9 @@ Once the data has been loaded, a&nbsp;&quot;<strong>Summary</strong>&quot; (one 
 	</li>
 	<li aria-level="1" dir="ltr">
 	<p dir="ltr" role="presentation">time &ndash; this <strong>required</strong> column provides the time between sequential telemetry locations.</p>
-
 	<p>While simple tools such as the MCP only need spatial coordinates, we assume that the app will be used primarily for home range calculations and therefore require that time data be provided. The times can be either be timestamps or cumulative time (in minutes). If the latter, the first time point does not need to be zero.</p>
-
 	<p>For timestamp data, we currently handle the standard POSIX time format (e.g., &ldquo;2006-12-30 08:00:00.000&rdquo;) and month/day/year hours:minutes (e.g., &ldquo;7/11/2009 6:01&rdquo;). We assume that the time zone is UTC since other time zones that involve daylight savings time can be problematic &ndash; times between 2:00 am and 3:00 am during the transitions to or from daylight savings time cannot be unambiguously converted to standard Linux time (seconds since midnight 1/1/1970).</p>
-
 	<p>The time column must have one of the following names:</p>
-
 	<ul>
 		<li>t, T, time, Time, TIME</li>
 		<li>timestamp, Timestamp, TIMESTAMP, date, Date, DATE</li>
@@ -158,7 +150,6 @@ Once the data has been loaded, a&nbsp;&quot;<strong>Summary</strong>&quot; (one 
 		<li>date_time, Date_Time, DATE_TIME</li>
 		<li>CummulTime, CUMMULTIME</li>
 	</ul>
-
 	<p>If multiple columns matching one of these names is present, the cumulative time (CummulTime or CUMMULTIME) takes precedence</p>
 	</li>
 	<li aria-level="1" dir="ltr">
@@ -176,9 +167,3 @@ Once the data has been loaded, a&nbsp;&quot;<strong>Summary</strong>&quot; (one 
 <p>Home range calculation require that the data set contain animal locations and some type of timestamp information. If the file contains information for multiple animals, an animal id is needed to distinguish the animals. The time and id fields are described in more detail below.&nbsp;</p>
 
 <p>(<a href="#toc">TOC</a>)</p>
-
-<h3><a id="projects" name="projects"></a>Projects&nbsp;(<a href="#toc">TOC</a>)</h3>
-
-<p dir="ltr">SEG provides the ability to create projects so you can group files together and optionally share them with other users.&nbsp; You can also save your uploaded and Movebank data to your project workspace.</p>
-
-<p dir="ltr">For instructions on how to create your projects and manage sharing, see <a href="https://help.hubzero.org/documentation/22/users/projects">documentation</a> on the Hubzero help page.</p>
